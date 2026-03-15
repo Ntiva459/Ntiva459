@@ -1,6 +1,6 @@
 # Hi, I'm Tivadar 👋
 
-I'm a Computer Science student from Romania who enjoys building things that combine **software, hardware, and real-world applications**.
+I'm an Automation student from Romania who enjoys building things that combine **software, hardware, and real-world applications**.
 
 I like creating practical projects, experimenting with new technologies, and turning ideas into working systems — whether it's an app, an embedded system, or a physical device.
 
